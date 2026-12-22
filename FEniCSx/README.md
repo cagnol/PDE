@@ -2,7 +2,7 @@
 
 Programmes et notebooks du chapitre 5 du livret d'exercices d'EDP (CentraleSupélec, édition 2026-2027), écrits pour FEniCSx (DOLFINx 0.10 ou plus récent).
 
-Les scripts `Chapter_V_FEniCS_*.py`, à la racine du dépôt, sont les versions utilisées dans les vidéos du cours. Ils sont écrits pour l'ancienne version de FEniCS et ne tournent pas avec FEniCSx.
+Les scripts `Chapter_V_FEniCS_*.py`, à la racine du dépôt, sont les versions écrits pour l'ancienne version de FEniCS et ne tournent pas avec FEniCSx.
 
 | Fichier | Exercice |
 |---|---|
@@ -21,4 +21,4 @@ Les scripts `Chapter_V_FEniCS_*.py`, à la racine du dépôt, sont les versions 
 
 Programs and notebooks of Chapter 5 of the PDE exercise booklet (CentraleSupélec, 2026-2027 edition), written for FEniCSx (DOLFINx 0.10 or later). The `Chapter_V_FEniCS_*.py` scripts at the root of this repository are the versions used in the video lectures: they are written for legacy FEniCS and do not run with FEniCSx.
 
-The table above gives the exercise solved by each file; the `-fr-` notebooks are in French and the `-en-` notebooks in English. Install FEniCSx with the conda command above (on Windows, use WSL2 with Ubuntu).
+The table above gives the exercise solved by each file; the `-fr-` notebooks are in French and the `-en-` notebooks in English. 
