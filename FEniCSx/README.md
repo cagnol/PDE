@@ -16,19 +16,6 @@ Les scripts `Chapter_V_FEniCS_*.py`, à la racine du dépôt, sont les versions 
 | `Chap5-fr-2.ipynb`, `Chap5-en-2.ipynb` | Corrigé des exercices III et XI |
 | `Chap5-Exo12.ipynb` | Corrigé de l'exercice XII |
 
-## Installation
-
-Sous Linux ou macOS (sous Windows, passer par WSL2 avec Ubuntu) :
-
-```bash
-conda create -n fenicsx -c conda-forge fenics-dolfinx mpich \
-      python-gmsh scipy matplotlib jupyter
-conda activate fenicsx
-```
-
-Cette commande installe aussi gmsh et SLEPc, dont se servent `chap5-ex12.py` et `schrodinger_sphere.py`.
-
----
 
 # Chapter 5: FEniCSx programs
 
